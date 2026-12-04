@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+#bIG TEXT
 <!--
 **GhostlyJellisa/GhostlyJellisa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -11,6 +11,11 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
-- 😄 Pronouns: ...
+- 😄 Pronouns: you/me
 - ⚡ Fun fact: ...
 -->
+```lua
+local message = "Haiiiii"
+while true do
+  print("screw this" or message)
+```
